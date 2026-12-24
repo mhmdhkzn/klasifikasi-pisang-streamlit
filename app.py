@@ -95,10 +95,10 @@ with st.sidebar:
     )
     st.divider()
     st.markdown("**Kategori kematangan**")
-    st.markdown("🍃 Belum matang  
-🍌 Matang  
-🟤 Terlalu matang  
-⚫ Busuk")
+    st.markdown("🍃 Belum matang")
+    st.markdown("🍌 Matang")
+    st.markdown("🟤 Terlalu matang")
+    st.markdown("⚫ Busuk")
 
 
 st.title("Klasifikasi Kematangan Pisang")
